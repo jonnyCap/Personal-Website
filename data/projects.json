@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-22T00:10:00.878Z",
+  "lastUpdated": "2026-11-29T00:10:02.695Z",
   "username": "jonnyCap",
-  "totalProjects": 9,
+  "totalProjects": 10,
   "projects": [
     {
       "id": "QueueGo",
@@ -232,7 +232,7 @@
       "forks": 0,
       "openIssues": 0,
       "updatedAt": "Nov 2026",
-      "rawUpdatedAt": "2026-11-15T00:10:15Z",
+      "rawUpdatedAt": "2026-11-22T00:10:01Z",
       "tags": [
         "JavaScript",
         "HTML5",
@@ -272,6 +272,57 @@
         "Mobile Development",
         "Algorithms"
       ],
+      "featured": false,
+      "isArchived": false
+    },
+    {
+      "id": "pitch-lab",
+      "name": "pitch-lab",
+      "title": "pitch lab",
+      "subtitle": "TypeScript",
+      "description": "Strict 2-second absolute pitch trainer with multi-timbre audio and >1-octave jumps.",
+      "githubUrl": "https://github.com/jonnyCap/pitch-lab",
+      "homepageUrl": null,
+      "primaryLanguage": "TypeScript",
+      "primaryLanguageColor": "#3178C6",
+      "languageStats": [
+        {
+          "name": "TypeScript",
+          "bytes": 323626,
+          "percentage": 50.5,
+          "color": "#3178C6"
+        },
+        {
+          "name": "Vue",
+          "bytes": 283137,
+          "percentage": 44.2,
+          "color": "#88badd"
+        },
+        {
+          "name": "Go",
+          "bytes": 12953,
+          "percentage": 2,
+          "color": "#00ADD8"
+        },
+        {
+          "name": "CSS",
+          "bytes": 9545,
+          "percentage": 1.5,
+          "color": "#563D7C"
+        },
+        {
+          "name": "Shell",
+          "bytes": 7311,
+          "percentage": 1.1,
+          "color": "#89E051"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "updatedAt": "Nov 2026",
+      "rawUpdatedAt": "2026-11-26T13:35:05Z",
+      "tags": [],
       "featured": false,
       "isArchived": false
     },
